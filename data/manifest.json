@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.30.1746",
-  "generatedAt": "2026-11-30T17:46:47.419713+00:00",
+  "version": "2026.12.07.1753",
+  "generatedAt": "2026-12-07T17:53:03.133019+00:00",
   "source": "OurAirports (public domain)",
   "airports": {
     "url": "https://raw.githubusercontent.com/avclock/avcock-data/main/data/clean_airports.json",
@@ -8,6 +8,6 @@
   },
   "heliports": {
     "url": "https://raw.githubusercontent.com/avclock/avcock-data/main/data/clean_heliports.json",
-    "count": 23301
+    "count": 23325
   }
 }
