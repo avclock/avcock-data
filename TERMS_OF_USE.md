@@ -54,7 +54,7 @@ The App is operated from the United States. If you use it elsewhere, you are res
 
 The App, including its name, code, and original written content (excluding third-party data), is owned by AvClock and protected by intellectual-property laws to the extent such protection is available. Some visual assets (such as app icons and imagery) were created with the assistance of generative-AI tools; the copyright status of AI-assisted works varies under current U.S. Copyright Office guidance and depends on the degree of human creative authorship involved, and we make no representation about the scope of any copyright protection in those specific assets. We do not claim ownership of, and do not intend to infringe, any third party's trademarks, copyrights, or other rights, and any resemblance is unintentional.
 
-If you believe content in the App, or content linked from the App, infringes your rights, email [avclock@protonmail.com](mailto:avclock@protonmail.com) identifying the content, your right and proof of it, your contact information, and a good-faith statement, and we will review properly documented requests and, where appropriate, promptly remove or replace the material or disable the link. We will terminate access for any user we determine, in appropriate circumstances, to be a repeat infringer of others' intellectual-property rights.
+If you believe content in the App, or content linked from the App, infringes your rights, email avclock@protonmail.com identifying the content, your right and proof of it, your contact information, and a good-faith statement, and we will review properly documented requests and, where appropriate, promptly remove or replace the material or disable the link. We will terminate access for any user we determine, in appropriate circumstances, to be a repeat infringer of others' intellectual-property rights.
 
 ## 12. Our website and blog
 
@@ -68,7 +68,7 @@ If you send us ideas, suggestions, bug reports, or other feedback, you agree tha
 
 ## 14. Privacy
 
-Your use is also governed by our [Privacy Policy](https://avclockapp.com/privacy). AvClock itself does not collect or transmit personal data and has no analytics or crash-reporting of its own. Apple separately and independently handles your purchase receipt and, if you have opted in at the iOS level, anonymous device diagnostics: that processing is governed by Apple's own privacy policy, not this one.
+Your use is also governed by our Privacy Policy. AvClock itself does not collect or transmit personal data and has no analytics or crash-reporting of its own. Apple separately and independently handles your purchase receipt and, if you have opted in at the iOS level, anonymous device diagnostics: that processing is governed by Apple's own privacy policy, not this one.
 
 ## 15. Termination
 
@@ -82,7 +82,7 @@ We may update these Terms and the Privacy Policy from time to time. When we do, 
 
 These Terms, and any dispute arising out of or relating to them, the App, or the Site, are governed by the Federal Arbitration Act and the laws of the State of Florida, USA, without regard to conflict-of-laws rules.
 
-**Informal resolution first.** Before bringing any claim, you agree to email [avclock@protonmail.com](mailto:avclock@protonmail.com) with a description of the dispute and the relief you want, and to try in good faith to resolve it informally for at least 30 days. Any deadline for bringing the claim is paused during that time.
+**Informal resolution first.** Before bringing any claim, you agree to email avclock@protonmail.com with a description of the dispute and the relief you want, and to try in good faith to resolve it informally for at least 30 days. Any deadline for bringing the claim is paused during that time.
 
 **Binding individual arbitration.** Except as stated below, any dispute that is not resolved informally will be settled by final and binding arbitration on an individual basis, administered by the American Arbitration Association (AAA) under its Consumer Arbitration Rules and, where they apply, its Mass Arbitration Supplementary Rules, rather than in court. The arbitrator, and not a court, decides questions about the scope, validity, or enforceability of this arbitration agreement. Fees are paid as the AAA's rules provide. The arbitration may be conducted by video, on written submissions, or in the county where you live, as the arbitrator decides. Judgment on the award may be entered in any court with jurisdiction.
 
@@ -92,7 +92,7 @@ These Terms, and any dispute arising out of or relating to them, the App, or the
 
 **Time limit.** To the extent the law allows, any claim must be brought within one year after it arises, or it is permanently barred.
 
-**Opt-out.** You may opt out of this arbitration agreement within 30 days of first accepting these Terms by emailing [avclock@protonmail.com](mailto:avclock@protonmail.com) with your name and a statement that you opt out. If you opt out, or if the class-action waiver is found unenforceable for a claim, that claim will be resolved in the state or federal courts located in Florida, and the rest of this section still applies to the extent it can.
+**Opt-out.** You may opt out of this arbitration agreement within 30 days of first accepting these Terms by emailing avclock@protonmail.com with your name and a statement that you opt out. If you opt out, or if the class-action waiver is found unenforceable for a claim, that claim will be resolved in the state or federal courts located in Florida, and the rest of this section still applies to the extent it can.
 
 Nothing in this section limits rights that cannot be waived under the mandatory consumer-protection laws of your country of residence.
 
@@ -117,15 +117,23 @@ Nothing in this section limits rights that cannot be waived under the mandatory 
 If you got the App from Apple's App Store, you and we acknowledge that:
 
 - These Terms are between you and us only, not Apple, and we, not Apple, are solely responsible for the App and its content. These Terms can't give you rights that conflict with Apple's Media Services Terms and Conditions.
+
 - Your license is to use the App on Apple-branded products you own or control, as permitted by Apple's Usage Rules, including through Family Sharing where the App supports it.
+
 - We are solely responsible for any maintenance and support of the App. Apple has no obligation whatsoever to provide any maintenance or support.
+
 - If the App fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) for the App. To the maximum extent the law allows, Apple has no other warranty obligation of any kind regarding the App, and any other claims, losses, liabilities, damages, costs, or expenses from a failure to conform to a warranty are our responsibility, subject to these Terms.
+
 - We, not Apple, are responsible for addressing any claims by you or a third party relating to the App or your possession or use of it, including product-liability claims, claims that the App fails to conform to any legal or regulatory requirement, and claims under consumer-protection, privacy, or similar laws.
+
 - If a third party claims that the App or your possession or use of it infringes that third party's intellectual-property rights, we, not Apple, are solely responsible for the investigation, defense, settlement, and discharge of that claim.
+
 - You represent and warrant that you are not located in a country subject to a U.S. Government embargo or designated by the U.S. Government as a "terrorist supporting" country, and that you are not on any U.S. Government list of prohibited or restricted parties.
+
 - You must comply with applicable third-party terms when using the App, such as your wireless carrier's data plan terms.
+
 - Apple and its subsidiaries are third-party beneficiaries of these Terms, and once you accept them, Apple will have the right (and will be deemed to have accepted the right) to enforce them against you as a third-party beneficiary.
 
 ## 20. Contact
 
-Questions, complaints, or claims about the App or these Terms: [avclock@protonmail.com](mailto:avclock@protonmail.com). We aim to reply within a few business days.
+Questions, complaints, or claims about the App or these Terms: avclock@protonmail.com. We aim to reply within a few business days.
